@@ -1,2 +1,2 @@
 # ndm
-Nvidea Driver Manager.
+Linux Nvidea Driver Manager.
